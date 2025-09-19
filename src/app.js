@@ -1,0 +1,10 @@
+import express from 'express';
+import bodyParser from 'body-parser';
+import authRoutes from './routes/auth.js';
+import produtoRoutes from './routes/produtos.js';
+const app = express();
+app.use(bodyParser.json());
+app.use('/auth', authRoutes);
+app.use('/produtos', produtoRoutes);
+app.get('/', (req,res)=>res.json({ok:true}));
+export default app;
