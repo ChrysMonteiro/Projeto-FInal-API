@@ -1,1 +1,1 @@
-# Modified project for TCC - includes JWT auth, protected /produtos, tests and CI
+Trabalho de Conclusão de Disciplina | Implemente testes automatizados rodando na pipeline para ela usando Supertest, Mocha e Chai.
